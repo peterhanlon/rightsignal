@@ -23,35 +23,38 @@ pick:
     30 tasks over 22 languages, ranks by Borda count of per-task ranks rather than
     by mean score, and has had its private column temporarily removed since January
     2026, so the placing rests on a vendor snapshot of an open-task view.'
-caveats: Microsoft's card for harrier-oss-v1-27b claims state-of-the-art on Multilingual
+caveats: 'Microsoft''s card for harrier-oss-v1-27b claims state-of-the-art on Multilingual
   MTEB v2 at release on a 74.3 average (0.6b 69.0), with no task count or rival scores
-  given. The Prompt20 compilation, last updated 18 November 2026, puts Harrier-OSS
-  v1 27B first on a 74.27 MTEB average and 78.27 retrieval (nDCG@10), ahead of Tencent's
-  KaLM-Embedding-Gemma3-12B-2511 on 72.3 and 75.7, with our pick third on retrieval
-  at 75.5. Harrier publishes no RTEB figure at all, but remember our 78.46 is NVIDIA's
-  own 16-task public RTEB subset rather than a placing on the live 30-task board,
-  so read it as unmatched, not as a win.
+  given, and Harrier still publishes no RTEB figure. The Prompt20 compilation of 18
+  November 2026 puts Harrier first on a 74.27 MTEB average and 78.27 retrieval nDCG@10,
+  ahead of Tencent''s KaLM-Embedding-Gemma3-12B-2511 on 72.3 and 75.7, with our pick
+  third on retrieval at 75.5. Our 78.46 is NVIDIA''s own 16-task public RTEB subset,
+  not a live-board placing: on a 23 November 2026 reading of the 30-task RTEB beta
+  board the pick sits third on 29 of 30 tasks, so treat it as a launch-day snapshot
+  rather than a current win.'
 challengers:
 - name: Harrier-OSS v1 27B
-  note: Leads the 18 November 2026 Prompt20 compilation on MTEB average (74.27) and
-    retrieval nDCG@10 (78.27), with our pick third on retrieval at 75.5 — but it is
-    a single third-party compilation, Microsoft's card gives no task count or rival
-    scores, and Harrier publishes no RTEB figure, so the slot's principal criterion
-    is untested.
+  note: Microsoft's card claims state-of-the-art on Multilingual MTEB v2 at release
+    on a 74.3 average, with no task count or rival scores, and a 23 November 2026
+    reading of the live MTEB leaderboard now ranks harrier-oss-v1-27b first on Multilingual
+    v2, so this is no longer just one third-party list. The Prompt20 compilation of
+    18 November 2026 agrees, placing it first on a 74.27 MTEB average and 78.27 retrieval
+    nDCG@10 against our pick's 75.5. It still has no complete RTEB run, so the slot's
+    principal criterion remains untested for it.
 - name: Nemotron-3.5-Embed-8B-BF16
   note: Released 21 October 2026 and now the current generation in NVIDIA's Nemotron
     Retriever collection, but the vendor states text-only embedding quality is unchanged
     from Nemotron 3 Embed, so there is no measured text-retrieval gain to move the
     title on.
 - name: EmbeddingGemma 2
-  note: 'Google''s open, lightweight EmbeddingGemma 2 was announced on 6 October 2026:
-    a 740M form factor with modular encoders that maps text, code, images, video and
-    audio into a single embedding space, aimed squarely at on-device work. It is no
-    longer wholly untested against our pick, as NVIDIA''s 21 October Nemotron 3.5
-    post benchmarks EmbeddingGemma-2 head-to-head on ViDoRe v3, Korean ViDoRe and
-    MIRACL Vision, but those are visual retrieval runs. There is still no like-for-like
-    RTEB or MTEB retrieval comparison against Nemotron-3-Embed-8B, so for pure text
-    retrieval the gap remains unmeasured.'
+  note: 'Google''s open EmbeddingGemma 2, announced on 6 October 2026, is an Apache
+    2.0 on-device model (270M text-only, 740M with all encoders) mapping text, code,
+    images, video and audio into one 768-dimension space. NVIDIA''s October Nemotron
+    3.5 post benchmarks it head-to-head, but only on visual retrieval runs. On a 23
+    November 2026 reading of the live boards it ranks #60 on MTEB English v2 and #40
+    on Multilingual v2 while our pick has no complete score on either, and EmbeddingGemma
+    2 has no RTEB placing at all, so pure text retrieval is still not compared like
+    for like.'
 history:
 - name: OpenAI text-embedding-ada-002
   from: 2023-08-01

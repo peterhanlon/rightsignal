@@ -26,30 +26,29 @@ pick:
 caveats: 'Open-weight but not open-source: the inference code is Apache-2.0, while
   the weights, derivatives and self-hosted outputs fall under the BreezeBlue Research
   and Non-Commercial Licence, and a paid breezeblue.ai subscription only covers outputs
-  from the hosted platform, not anything you generate locally. On the current provider-voice
-  board Breeze sits third among open-weight models at 1229, behind Fish Audio Drama
-  3 (1275) and Drama 3 Preview (1239), so if you need commercial self-hosting the
-  MIT-licensed Ming-3.0-tts (1182) is the cleanest route, while Drama 3''s Community
-  Licence v1.0 is only free commercially below US$500k annual revenue and grants no
-  rights to offer it to third parties as a TTS, voice-cloning or inference service,
-  whatever your revenue. Step Audio EditX (Mar 2026) is the lighter fallback at 1100,
-  and Breeze itself speaks English and Chinese only.'
+  from the hosted platform, not anything you generate locally. On the current Artificial
+  Analysis provider-voice board Breeze sits third among open-weight models at 1231,
+  behind Fish Audio Drama 3 (1280) and Drama 3 Preview (1241), with Ming-3.0-tts (1179)
+  and Step Audio EditX (Mar 2026) (1101) further back. Drama 3''s Fish Audio Community
+  Licence v1.0 is free commercially only below US$500k annual revenue, and offering
+  the model to others as a voice or inference service needs a paid licence whatever
+  you earn; Breeze itself speaks English and Chinese only.'
 challengers:
 - name: Fish Audio Drama 3
   note: 'Highest-ranked open-weight model on the Artificial Analysis provider-voice
-    arena at 1277, inside the overall top ten and ahead of Drama 3 Preview (1237)
-    and the previous pick, Breeze TTS 2 (1228). Its Community Licence is usable commercially
-    below US$500k revenue, unlike Breeze''s research-only weights, though it bars
-    offering the model as a hosted TTS or inference service. Budget for the hardware:
-    37.0 GB of FP8 engine weights before KV cache and vocoder, or 20.8 GB on the official
-    int4 build.'
+    arena at 1280, ninth overall and ahead of Drama 3 Preview (1241) and the current
+    pick, Breeze TTS 2 (1231). Its Fish Audio Community Licence v1.0 allows commercial
+    use below US$500k annual revenue, unlike Breeze''s research-only weights, though
+    serving it to third parties as a voice or inference service needs a paid licence.
+    Budget for the hardware: 37.0 GB of engine weights on the default FP8 checkpoint
+    before KV cache and vocoder, or 20.8 GB on the official int4 GPTQ build.'
 - name: StepFun StepAudio 2.5 TTS (Aug 2026)
   note: Still trails the pick on the Artificial Analysis provider-voice board, sitting
-    at 1214 against Breeze TTS 2 on 1228, with Fish Audio Drama 3 (1277) and Drama
-    3 Preview (1237) ahead of both. StepFun's newer StepAudio 3 TTS has since taken
-    third place overall at 1307, but like 2.5 it is proprietary and API-only with
-    no weights published, so neither helps self-hosters. StepFun's open-weight audio
-    line remains Step-Audio-EditX, at 1100 on the same board, plus Step-Audio-2-mini.
+    at 1216 against Breeze TTS 2 on 1231, with Fish Audio Drama 3 (1280) and Drama
+    3 Preview (1241) ahead of both. StepFun's newer StepAudio 3 TTS now ranks fourth
+    overall at 1309, but like 2.5 it is priced per million characters and API-only
+    with no weights published, so neither helps self-hosters. StepFun's open-weight
+    audio line remains Step-Audio-EditX, at 1101 on the same board, plus Step-Audio-2-mini.
 history:
 - name: Bark
   from: 2023-08-01

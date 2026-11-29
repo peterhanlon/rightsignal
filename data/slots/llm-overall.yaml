@@ -20,16 +20,17 @@ pick:
     Proprietary and hosted, at about $7.76 per Index task, and Claude Opus 5.5 still
     leads Vellum's HLE board and the neutral Terminal-Bench 4.0 run, so check the
     agentic coding case separately.
-caveats: 'Artificial Analysis v5.0.1 has moved again: read on 22 November the board
-  runs Claude Fable 5.2 (max) 65 at $26.54 per task, GPT-6.2 Astra (max) 62 at $4.00,
-  Gemini 4 Neon (xhigh) 61 at $6.44, Gemini 4 Carbon (high) fourth on 60 at $7.76
-  and Claude Opus 5.5 (max) 59 at $10.04 — Astra and Neon only landed on 17 and 18
-  November, so anything quoting the v5.0 launch figures of 59, 58 and 57 is two releases
-  behind. Carbon does not lead the agentic board either: Vals AI''s neutral mini-SWE-agent
-  run of Terminal-Bench 4.0 had Claude Fable 5.2 and Claude Opus 5.5 tied on 65.15%
-  as of 19 November, with Carbon absent from the top rows. Arena text is the one board
-  Carbon still holds, first at 1539 on the board published 19 November, but on roughly
-  4,300 votes against tens of thousands for the models below it, so treat it as provisional.'
+caveats: 'Artificial Analysis v5.0.1 has moved on: read on 29 November the board runs
+  Claude Fable 5.2 (max) 64.8 at $26.54 per task, GPT-6.2 Astra (max) 62.2 at $4.00,
+  Gemini 4 Neon (xhigh) 61.5 at $6.44, Gemini 4 Carbon (high) fourth on 60.1 at $7.76
+  and Claude Opus 5.5 (max) 59.1 at $10.04 — Astra and Neon only landed on 17 and
+  18 November, so anything quoting the v5.0 launch figures of 59, 58 and 57 is two
+  releases behind. Carbon does not lead the agentic board either: Vals AI''s neutral
+  mini-SWE-agent run of Terminal-Bench 4.0, updated 19 November, has Claude Fable
+  5.2 and Claude Opus 5.5 tied on 65.15%, with Carbon sixth on 63.13%, level with
+  GPT-6.2 Astra and behind Claude Sonnet 5.5 and Kimi K3.1 Pro. Arena text is the
+  one board Carbon still holds, first at 1539 read on 29 November, but on 4,255 votes
+  at ±9.6 against tens of thousands for the models below it, so treat it as provisional.'
 challengers:
 - name: Claude Fable 5.2 (Max)
   note: 'Still tops Artificial Analysis Intelligence Index v5.0.1 on 65, held since

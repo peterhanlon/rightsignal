@@ -23,40 +23,41 @@ pick:
     full 256K. The pick is about deployability: Apache-2.0 weights, QAT builds sized
     for laptops, native function calling and image input, rather than raw benchmark
     score.'
-caveats: 'Qwen3.8 27B no longer has this size class to itself: on Artificial Analysis''s
-  Intelligence Index v5 it scores 20 at xhigh (17 medium, 16 low, 10 non-reasoning),
-  with Nanbeige4.3-33B and Thinking Machines'' Apache-2.0 Inkling 2 Mini also at 20,
-  while the pick remains unscored on that board. None of the three is an easier fit
-  on a 16GB machine, though — Unsloth puts 4-bit Qwen3.8-27B at 16-19GB of total memory
-  even with its new Dynamic V3.1 GGUFs, the dense Nanbeige4.3-33B needs well over
-  20GB at usable precision, and Inkling 2 Mini carries a roughly 20GB footprint that
-  its makers pair with a 32GB Mac recommendation. The pick''s QAT int4 GGUF is still
-  the measured fit at 14.25GB in Unsloth''s dynamic build against 14.44GB for a naive
-  Q4_0 conversion of the same checkpoint, wanting about 15GB at modest context, but
-  the title is now genuinely contested rather than merely under review.'
+caveats: 'Artificial Analysis has now scored the pick, and it does not flatter it:
+  Gemma 4 26B A4B (reasoning) sits at 4 on Intelligence Index v5.0.2, ranked #14 of
+  15 in its open-weights size class against a median of 11, while Qwen3.8 27B (xhigh),
+  Nanbeige4.3-33B and Thinking Machines'' Apache-2.0 Inkling 2 Mini all score 20.
+  Qwen''s other effort levels are 18 at medium, 16 at low and 10 non-reasoning, so
+  there is no reading of that board on which the pick is competitive on raw quality.
+  What still argues for it is fit: Unsloth''s dynamic UD-Q4_K_XL QAT build is 14.25GB
+  against 14.44GB for a naive Q4_0 of the same checkpoint and wants about 15GB of
+  total memory at modest context, whereas Inkling 2 Mini carries a roughly 20GB footprint
+  and a 32GB-RAM Mac recommendation from its makers.'
 challengers:
 - name: Inkling 2 Mini
-  note: 'Now #1 on Artificial Analysis''s small open board at 300, ahead of Nanbeige4.3-33B
-    (299) and Qwen3.8 27B xhigh (298), with the pick unscored there — but its roughly
-    20GB footprint and the makers'' 32GB Mac recommendation put it outside this slot''s
-    16GB budget, and there are no tool-calling-under-quantisation numbers.'
+  note: 'Scores 20 on Artificial Analysis''s Intelligence Index v5.0.2, level with
+    Nanbeige4.3-33B and Qwen3.8 27B (xhigh) rather than leading them — the old 300/299/298
+    figures were on the pre-v5 scale and no longer apply. The pick is now scored on
+    that same board at 4, so the quality gap runs firmly against the pick. The catch
+    is fit: Thinking Machines puts the total memory footprint at roughly 20GB and
+    supports Macs with at least 32GB of RAM via Ollama, over this slot''s 16GB budget,
+    and there are still no tool-calling-under-quantisation numbers.'
 - name: Qwen3.8 27B
-  note: Scores 20 at xhigh on Artificial Analysis's Intelligence Index v5 (17 medium,
-    16 low, 10 non-reasoning), level with Nanbeige4.3-33B and Inkling 2 Mini, while
-    the pick is unscored there — so there is no like-for-like quality gap to quote,
-    and the older 300-odd point figures were on the pre-v5 scale. Unsloth now ships
-    Dynamic V3.1 GGUFs of it, but puts the 4-bit build at 16-19GB of total memory,
-    over the slot's 16GB budget. A dense 27B also decodes far slower than the pick's
-    3.8B active parameters.
+  note: Scores 20 at xhigh on Artificial Analysis's Intelligence Index v5.0.2, with
+    18 at medium, 16 at low and 10 non-reasoning — level with Nanbeige4.3-33B and
+    Inkling 2 Mini, and well clear of the pick, which that board now scores at 4.
+    The older 300-odd point figures were on the pre-v5 scale and no longer apply.
+    It remains a dense 27B, so it decodes far slower than the pick's 3.8B active parameters
+    and a 4-bit build leaves no headroom on a 16GB machine.
 - name: Nanbeige4.3-33B
   note: 'Matches Qwen3.8 27B (xhigh) at 20 on Artificial Analysis''s Intelligence
-    Index v5.0.1 rather than leading it - the earlier 306-vs-303 figures were on the
-    pre-v5 scale and no longer apply. The strengths are lopsided: 30% on Terminal-Bench
-    4.0 against Qwen''s 6%, but 7% on HLE-Diamond against 15%, and it spends 158K
-    output tokens per index task to Qwen''s 110K. Nanbeige has shipped no quants itself,
-    but release-day community GGUFs publish sizes - 23.5GB at Q5_K_M, 30.1GB at Q6_K
-    - so a dense 33B sits outside a 16GB budget at usable precision, and there are
-    still no tool-calling-under-quantisation numbers.'
+    Index v5.0.2 rather than leading it — the earlier 306-vs-303 figures were on the
+    pre-v5 scale — while the pick is now scored on the same board at 4 rather than
+    unscored. The strengths are lopsided: release coverage of the evaluation puts
+    it at 23.8 on Terminal-Bench 4.0 against 6.3 for Qwen3.8-27B, with weaker knowledge
+    results, so quote the published figures rather than 30% against 6%. Nanbeige has
+    shipped no quants itself and it is a dense 33B under Apache 2.0, so it sits outside
+    a 16GB budget at usable precision, with no tool-calling-under-quantisation numbers.'
 history:
 - name: Llama 2 13B Chat
   from: 2023-08-01
