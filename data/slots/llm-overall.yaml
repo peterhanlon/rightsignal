@@ -71,7 +71,7 @@ history:
 - name: Claude Fable 5.1
   from: *id001
   to: *id002
-last_reviewed: 2026-11-22
+last_reviewed: 2026-11-29
 watch:
   keywords:
   - llm

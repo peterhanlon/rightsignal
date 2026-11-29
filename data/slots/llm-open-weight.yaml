@@ -76,7 +76,7 @@ history:
 - name: DeepSeek-V4.1-Flash-1017
   from: *id002
   to: *id003
-last_reviewed: *id003
+last_reviewed: 2026-11-29
 watch:
   keywords:
   - open weight
