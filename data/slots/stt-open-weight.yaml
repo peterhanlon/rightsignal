@@ -40,34 +40,36 @@ caveats: 'Nothing on the board that ranks ARK first is independently verified: a
   not Apache-2.0.'
 challengers:
 - name: Voxtral Small Transcribe 3
-  note: It sits sixth on the Artificial Analysis non-streaming board at 2.09% AA-WER
-    with a median speed factor of 77.8, behind Fun-Realtime-ASR-preview (1.73%), ElevenLabs
-    Scribe v3 (1.95%), Xing-Audio4.0-ASR-Preview (2.00%), MAI-Transcribe-2 (2.04%)
-    and Zoom Scribe V2.1 Pro (2.06%). That index is AA-WER v2.2, a duration-weighted
-    blend of just three datasets (AA-AgentTalk 50%, VoxPopuli-Cleaned-AA 25%, Earnings22-Cleaned-AA
-    25%), so it will not line up with the eight-set mean this slot quotes, where this
-    model does not appear. Artificial Analysis counts 16 open-weights models out of
-    73 evaluated and does not list this one among them — the most accurate open-weights
-    entry is Salesforce's SOV-Transcribe-1 at 2.28% — so the licence and weight availability
-    this slot needs remain unverified.
+  note: 'Artificial Analysis has it among the leading non-streaming entries at roughly
+    2.1% AA-WER, having entered at #3 on launch, but that index is AA-WER v2.2, a
+    duration-weighted blend of just three datasets (AA-AgentTalk, VoxPopuli-Cleaned-AA,
+    Earnings22-Cleaned-AA), so it will not line up with the self-reported eight-set
+    mean this slot quotes, where this model does not appear. Speed is the trade-off:
+    Artificial Analysis measured its speed factor at 65.8x, against 307.5x for MAI-Transcribe-2.
+    The board now counts 18 open-weights models out of 77 evaluated and does not list
+    this one among them, with Salesforce''s SOV-Transcribe-1 the most accurate open-weights
+    entry at 2.28%, so the licence and weight availability this slot needs remain
+    unverified.'
 - name: microsoft/VibeVoice-ASR-Streaming-7B
-  note: 'Microsoft has now filled in the gaps: the 7B card ships under MIT, and the
-    streaming technical report (arXiv 2609.02812) quotes a real-time factor at or
-    below 0.104 on an A100, with ten languages supported rather than the four originally
-    tagged. The accuracy numbers are still the authors'' own — it does not appear
-    on the Open ASR Leaderboard, which ARK-ASR-3B continues to head at 4.76 mean WER.
-    Worth a look if you need streaming speaker-attributed transcription, but you cannot
-    yet compare it like-for-like on WER.'
+  note: 'The MIT licence, ten-language support and sub-0.104 real-time factor quoted
+    here all come from Microsoft''s own card and streaming technical report, so treat
+    them as vendor figures rather than measured ones. The model has no row on either
+    independently run surface: not on the official Open ASR Leaderboard Space, which
+    now runs v1.16.3 over nine datasets on H200 BF16 and is led among single-model
+    open-weights by Oruk''s Fourier 2B at 5.52%, nor on the self-reported eval-results
+    board that ARK-ASR-3B tops at 4.76 mean WER. Worth a look if you need streaming
+    speaker-attributed transcription, but you cannot yet compare it like-for-like
+    on WER.'
 - name: Qwen3.5 Omni Flash / Plus
-  note: 'Qwen3.5 Omni Flash is still on the Artificial Analysis non-streaming board
-    at 13.5% AA-WER, nowhere near the leaders: Fun-Realtime-ASR-preview 1.7%, ElevenLabs
-    Scribe v3 1.9% and MAI-Transcribe-2 2.0%. Qwen3.5 Omni Plus no longer shows in
-    the board''s summary table, so treat its 3.5% as unconfirmed until it reappears,
-    and note that the AA-WER v2 index is an audio-duration-weighted mean of three
-    datasets (AA-AgentTalk, VoxPopuli-Cleaned-AA, Earnings22-Cleaned-AA), which is
-    not comparable with the Open ASR Leaderboard''s eight-set mean. Neither variant
-    appears on the Open ASR Leaderboard, which ARK-ASR-3B still heads at 4.76 mean
-    WER.'
+  note: Qwen3.5 Omni Flash remains well off the pace on Artificial Analysis' non-streaming
+    board, whose AA-WER v2.2 index is an audio-duration-weighted mean of just three
+    datasets (AA-AgentTalk, VoxPopuli-Cleaned-AA, Earnings22-Cleaned-AA) and so is
+    not comparable with the Hugging Face eight-set mean quoted in this slot. Qwen3.5
+    Omni Plus no longer shows in the board's summary table, so treat its 3.5% as unconfirmed
+    until it reappears. Neither variant has a row on the official Open ASR Leaderboard,
+    now re-based to v1.16.3 over nine datasets on H200 BF16 and led among single-model
+    open-weights by Oruk's Fourier 2B at 5.52%, nor on the self-reported eval-results
+    board that ARK-ASR-3B tops at 4.76 mean WER.
 history:
 - name: Whisper large-v2
   from: 2023-08-01

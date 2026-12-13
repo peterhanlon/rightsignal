@@ -23,22 +23,27 @@ pick:
     full 256K. The pick is about deployability: Apache-2.0 weights, QAT builds sized
     for laptops, native function calling and image input, rather than raw benchmark
     score.'
-caveats: 'Artificial Analysis has now scored the pick, and it does not flatter it:
-  Gemma 4 26B A4B (reasoning) sits at 4 on Intelligence Index v5.0.2, ranked #14 of
-  15 in its open-weights size class against a median of 11, while Qwen3.8 27B (xhigh),
-  Nanbeige4.3-33B and Thinking Machines'' Apache-2.0 Inkling 2 Mini all score 20.
-  Qwen''s other effort levels are 18 at medium, 16 at low and 10 non-reasoning, so
-  there is no reading of that board on which the pick is competitive on raw quality.
-  What still argues for it is fit: Unsloth''s dynamic UD-Q4_K_XL QAT build is 14.25GB
-  against 14.44GB for a naive Q4_0 of the same checkpoint and wants about 15GB of
-  total memory at modest context, whereas Inkling 2 Mini carries a roughly 20GB footprint
-  and a 32GB-RAM Mac recommendation from its makers.'
+caveats: 'Artificial Analysis has scored the pick on Intelligence Index v5.0.2 and
+  it does not flatter it: Gemma 4 26B A4B (reasoning) sits at 4, at the lower end
+  of open-weights models in the 4B-40B class against a median of 14, while Qwen3.8
+  27B (xhigh), Nanbeige4.3-33B and Thinking Machines'' Apache-2.0 Inkling 2 Mini all
+  score 20 and Qwen4 35B A3B leads on 25. The one exception is the non-reasoning variant,
+  scored at an estimated 13 against a median of 6 for comparable models and ahead
+  of Qwen3.8 27B''s 10, so the gap is about reasoning effort rather than the whole
+  board. What still argues for the pick is fit: Unsloth''s dynamic UD-Q4_K_XL QAT
+  build is 14.2GB and wants about 15GB of total memory at roughly 8K context, whereas
+  Inkling 2 Mini carries a roughly 20GB footprint and a 32GB-RAM Mac recommendation
+  from its makers.'
 challengers:
 - name: Qwen4 35B A3B
-  note: 'New #1 on Artificial Analysis''s small open board (305 xhigh, 302 low, 301
-    high), ahead of Inkling 2 Mini and Nanbeige4.3-33B, with the pick outside the
-    top ten — but it is a 35B-total MoE with no published 4-bit memory footprint against
-    this slot''s 16GB budget, and no tool-calling-under-quantisation numbers.'
+  note: 'Still the strongest small open model on Artificial Analysis: 25 at xhigh
+    on Intelligence Index v5.0.2, with 23 at both high and low and 14 non-reasoning,
+    ahead of Inkling 2 Mini and Nanbeige4.3-33B on 20 and well clear of the pick''s
+    4. The older 300-odd figures were on the pre-v5 scale and no longer apply. The
+    catch is fit: it is a 35B-total, 3B-active Apache-2.0 MoE whose compressed builds
+    need roughly 18-25GB per Unsloth''s deployment guide and early hardware testing,
+    so it wants a 24GB Mac or a 32GB Windows laptop rather than this slot''s 16GB
+    budget, and there are still no tool-calling-under-quantisation numbers.'
 - name: Inkling 2 Mini
   note: 'Scores 20 on Artificial Analysis''s Intelligence Index v5.0.2, level with
     Nanbeige4.3-33B and Qwen3.8 27B (xhigh) rather than leading them — the old 300/299/298

@@ -20,26 +20,28 @@ pick:
     Proprietary and hosted, at about $7.76 per Index task, and Claude Opus 5.5 still
     leads Vellum's HLE board and the neutral Terminal-Bench 4.0 run, so check the
     agentic coding case separately.
-caveats: 'Artificial Analysis v5.0.1 has moved on: read on 29 November the board runs
-  Claude Fable 5.2 (max) 64.8 at $26.54 per task, GPT-6.2 Astra (max) 62.2 at $4.00,
-  Gemini 4 Neon (xhigh) 61.5 at $6.44, Gemini 4 Carbon (high) fourth on 60.1 at $7.76
-  and Claude Opus 5.5 (max) 59.1 at $10.04 — Astra and Neon only landed on 17 and
-  18 November, so anything quoting the v5.0 launch figures of 59, 58 and 57 is two
-  releases behind. Carbon does not lead the agentic board either: Vals AI''s neutral
-  mini-SWE-agent run of Terminal-Bench 4.0, updated 19 November, has Claude Fable
-  5.2 and Claude Opus 5.5 tied on 65.15%, with Carbon sixth on 63.13%, level with
-  GPT-6.2 Astra and behind Claude Sonnet 5.5 and Kimi K3.1 Pro. Arena text is the
-  one board Carbon still holds, first at 1539 read on 29 November, but on 4,255 votes
-  at ±9.6 against tens of thousands for the models below it, so treat it as provisional.'
+caveats: 'Artificial Analysis has moved on twice since: the index is now v5.0.2 (Terminal-Bench
+  updated to 4.1 on 24 November), and the live board read on 13 December runs Claude
+  Fable 5.2 (max) 65 at $26.54 per task, GPT-6.3 Astra (max) 64 at $6.13, Gemini 4
+  Neon (xhigh) 62 at $6.44, Gemini 4 Carbon (high) fourth on 60 at $7.76 and Claude
+  Opus 5.5 (max) 59 at $10.04 - GPT-6.3 Astra only landed on 11 December, so anything
+  still quoting GPT-6.2 Astra at 62 is a release behind. Carbon does not lead the
+  agentic board either: Vals AI''s neutral mini-SWE-agent run of Terminal-Bench 4.0,
+  updated 9 December, puts GPT-6.3 Astra first on 68.69%, Claude Fable 5.2 and Claude
+  Opus 5.5 tied on 65.15%, and Carbon seventh on 63.13%, behind Claude Sonnet 5.5
+  and Kimi K3.1 Pro. Arena text is the one board Carbon still holds, first at 1539,
+  but on roughly 4,300 votes against tens of thousands for the models below it, so
+  treat it as provisional.'
 challengers:
 - name: Claude Fable 5.2 (Max)
-  note: 'Still tops Artificial Analysis Intelligence Index v5.0.1 on 65, held since
-    its 9 November release, but it is no longer measured against Carbon directly:
-    GPT-6.2 Astra (max) on 62 and Gemini 4 Neon (xhigh) on 61 now sit between them,
-    and at $26.54 per index task Fable 5.2 is the dearest entry on the board against
-    $4.00 for Astra. It is not a one-board result — Vals AI''s neutral mini-SWE-agent
-    run has it tied with Claude Opus 5.5 at the top of Terminal-Bench 4.0 on 65.15%,
-    and it leads WebDev Arena on 1824. It has still not taken Arena text, where Gemini
+  note: 'Still tops Artificial Analysis Intelligence Index v5.0.2 on 65, but it is
+    no longer measured against Carbon directly: GPT-6.3 Astra (max) on 64 and Gemini
+    4 Neon (xhigh) on 62 now sit between them, and at $26.54 per index task Fable
+    5.2 is the dearest entry on the board against $6.13 for Astra. It is no longer
+    top of the agentic board either - Vals AI''s neutral mini-SWE-agent run of Terminal-Bench
+    4.0, updated 9 December, has GPT-6.3 Astra first on 68.69% with Fable 5.2 tied
+    with Claude Opus 5.5 on 65.15%, and on WebDev Arena it reads about 1,815, a shade
+    behind Claude Opus 5.5 on 1,817. It has still not taken Arena text, where Gemini
     4 Carbon leads at 1539.'
 history:
 - name: GPT-4

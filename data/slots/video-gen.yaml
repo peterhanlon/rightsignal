@@ -14,28 +14,33 @@ pick:
   version: ''
   url: https://huggingface.co/Wan-AI
   licence: not verified in dossier — check Alibaba's release terms
-  why: 'Wan 3.0 is #1 on Artificial Analysis''s AA-Video-T2V v2.1 with-audio board
-    (1175, just two Elo above Utopai X on 1173, with the confidence intervals overlapping)
-    and #1 on AA-Video-Editing v1.1 (1197), where Google''s Gemini Omni Flash 1.2
-    is the nearest challenger on 1166. Alibaba''s Model Studio documentation confirms
-    clips of up to 30 seconds in a single job at 480P, 720P or 1080P, with dialogue,
-    sound effects and music generated in the same pass rather than dubbed in post.
-    It is hosted-only, with no Wan 3.0 weights on the Wan-AI Hugging Face org, so
-    check Alibaba Cloud''s terms before any commercial work.'
-caveats: 'The lead is narrower than it looks: Wan 3.0 tops text-to-video with audio
-  on 1175, only two Elo above Utopai X on 1173 with the two intervals overlapping,
-  and tops video editing on 1197, but it is only fifth on the silent text-to-video
-  board (1138, behind HeyGen Video 1 on 1147, MAGI-2 on 1144 and Hyperflow H3 and
-  Utopai X on 1141) and fifteenth on image-to-video with audio (1110), where MAGI-2
-  leads on 1163 ahead of Dreamina Seedance 2.5 on 1158. The v2.1 boards are re-based
-  with Kling 3.0 1080p (Pro) pinned at exactly 1000, so Elo figures quoted earlier
-  this year are not comparable. There are still no open weights, and the $12 per minute
-  Artificial Analysis lists is the 1080P tier at $0.20 per second; 480P runs at $0.05
-  per second, with lower rates in some regions.'
+  why: Wan 3.0 now sits third on Artificial Analysis's AA-Video-T2V v2.1 with-audio
+    board (1171), behind Agnes Video 3.0 Preview on 1175 and Utopai X on 1173, with
+    all three confidence intervals overlapping, but it still wins AA-Video-Editing
+    v1.2 outright on 1217, nearly 40 Elo clear of Gemini Omni Flash 1.2 on 1178. Alibaba's
+    Model Studio documentation confirms clips of up to 30 seconds in a single job
+    at 480P, 720P or 1080P, with dialogue, sound effects and music generated in the
+    same pass rather than dubbed in post. It is hosted-only, with no Wan 3.0 weights
+    on the Wan-AI Hugging Face org, so check Alibaba Cloud's terms before any commercial
+    work.
+caveats: 'The lead is now a tie at best: Wan 3.0 is third on text-to-video with audio
+  (1171, behind Agnes Video 3.0 Preview on 1175 and Utopai X on 1173, with the intervals
+  overlapping), fifth on the silent board (1139, behind Utopai X on 1145, Kung Fu
+  Santa Preview and MAGI-2 on 1144 and HeyGen Video 1 on 1142) and seventeenth on
+  image-to-video with audio (1107), where Kung Fu Santa Preview leads on 1172 ahead
+  of MAGI-2 on 1157. Its clear win is video editing, where it tops the re-based v1.2
+  board on 1217; the v2.1 and v1.2 boards are pinned with Kling 3.0 1080p (Pro) at
+  exactly 1000, so Elo figures quoted earlier this year are not comparable. There
+  are still no open weights, and the $12 per minute Artificial Analysis lists is the
+  1080P tier at $0.20 per second; 480P runs at $0.05 per second, with lower rates
+  in some regions.'
 challengers:
 - name: Agnes Video 3.0 Preview
-  note: 'New #1 on AA''s silent text-to-video board (1173 v Wan 3.0''s 1170), but
-    it is a preview and the board ignores native audio.'
+  note: 'Now #1 on AA''s with-audio text-to-video board (1175 against Wan 3.0''s 1171),
+    not the silent board, which Utopai X still leads on 1145 — and the gap sits well
+    inside the confidence intervals. It is a research preview capped at 15 seconds
+    of 1080p per clip, so it will not cover Wan 3.0''s 30-second single-pass jobs.
+    At $4.80 per minute against Wan''s $12 it is worth a bake-off on short hero shots.'
 history:
 - name: Runway Gen-2
   from: 2023-06-07

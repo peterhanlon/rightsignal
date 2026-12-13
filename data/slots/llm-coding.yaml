@@ -20,26 +20,25 @@ pick:
     Kimi Code CLI tops AA's Terminal-Bench 4.1 harness run at 68% — and Vals' fallback-adjusted
     view drops Opus 5.5 to 53.54% on 4.0, so check how much your harness leans on
     retries.
-caveats: 'Vals'' Terminal-Bench 4.0 board, updated 19 November 2026, has Claude Fable
-  5.2 and Claude Opus 5.5 tied first at 65.15%, then Sonnet 5.5 (64.14%), Kimi K3.1
-  Pro (63.64%), GPT-6.2 Astra and Gemini 4 Carbon (both 63.13%), with GPT-6 Astra
-  ninth on 59.60% and Opus 5 fifteenth on 53.53%. Don''t read it against Vals'' Terminal-Bench
-  2.1 numbers: 2.1 ran on the Terminus 2 harness and 4.0 on mini-swe-agent, so figures
-  like 87.64% sit on a different scale entirely. Vals'' Opus 5.5 model page also publishes
-  fallback-adjusted scores — counting fallback-assisted tasks as failures takes it
-  from 87.64% to 79.77% on 2.1 and from that page''s 61.62% to 53.54% on 4.0, a lower
-  base than the 65.15% now on the leaderboard — so check how hard your harness leans
-  on retries.'
+caveats: Vals has retired its Terminal-Bench 4.0 board in favour of 4.1 (updated 12
+  December 2026), where GPT-6.3 Astra leads on 71.72%, Claude Fable 5.2 is second
+  on 66.16% and Claude Opus 5.5 sits eighth on 62.12%; even the archived 4.0 board
+  now shows GPT-6.3 Astra first on 68.69%, with Fable 5.2 and Opus 5.5 tied behind
+  it on 65.15%. Vals runs everything through mini-swe-agent while the official Terminal-Bench
+  4.1 table runs each model in its own CLI (Claude Code, Codex, Antigravity CLI, GitHub
+  Copilot), so the two sets of numbers are not comparable — and neither is comparable
+  with older Terminus-harness 2.x figures. Match the board's harness to yours before
+  reading anything into a two-point gap.
 challengers:
 - name: Claude Fable 5.2
-  note: 'Fable 5.2 ties Claude Opus 5.5 at the top of the model entries on the official
-    Terminal-Bench 4.1 table (65.76%) and on Vals'' 19 November Terminal-Bench 4.0
-    board (65.15%), and beats it where the two separate: 49.1% vs 45.5% on repo-scale
-    FrontierCode 2.0 and 58.47 on Artificial Analysis''s Coding Agent Index v2.1,
-    where Opus 5.5 no longer shares the lead. Copilot Fusion leads Terminal-Bench
-    4.1 at 71.21% but is a Copilot router/harness entry rather than a model, and Gemini
-    4 Neon''s 58.64 tops the Coding Agent Index on that board alone. Margins are narrow,
-    so check your own harness.'
+  note: 'Fable 5.2 matches Opus 5.5 among the model entries on the official Terminal-Bench
+    4.1 table (both 65.8%, behind Copilot Fusion''s 71.2% in the GitHub Copilot harness)
+    and pulls ahead wherever the boards diverge: second on Vals'' 4.1 board at 66.16%
+    against Opus 5.5''s 62.12%, 49.1% vs 45.5% on repo-scale FrontierCode 2.0, and
+    the top model entry on Artificial Analysis''s Coding Agent Index at 58, where
+    Antigravity CLI with Gemini 4 Neon now leads on 59. It is the dearer run, though
+    — roughly 16.5k dollars against 4.7k for the full official 4.1 evaluation — so
+    weigh a two-to-four point margin against your token budget and your own harness.'
 history:
 - name: GPT-4
   from: 2023-08-01
