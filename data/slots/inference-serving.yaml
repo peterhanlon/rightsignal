@@ -43,7 +43,7 @@ challengers:
   note: Near-parity overall and faster on agentic/structured workloads, with major
     production adoption (xAI, AMD, LinkedIn, Cursor).
 history: []
-last_reviewed: 2026-11-29
+last_reviewed: 2026-12-13
 watch:
   keywords:
   - inference server

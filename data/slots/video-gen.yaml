@@ -32,7 +32,10 @@ caveats: 'The lead is narrower than it looks: Wan 3.0 tops text-to-video with au
   this year are not comparable. There are still no open weights, and the $12 per minute
   Artificial Analysis lists is the 1080P tier at $0.20 per second; 480P runs at $0.05
   per second, with lower rates in some regions.'
-challengers: []
+challengers:
+- name: Agnes Video 3.0 Preview
+  note: 'New #1 on AA''s silent text-to-video board (1173 v Wan 3.0''s 1170), but
+    it is a preview and the board ignores native audio.'
 history:
 - name: Runway Gen-2
   from: 2023-06-07
@@ -58,7 +61,7 @@ history:
 - name: Gemini Omni Flash
   from: 2026-06-30
   to: *id001
-last_reviewed: 2026-11-29
+last_reviewed: 2026-12-13
 watch:
   keywords:
   - video generation

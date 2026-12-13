@@ -36,12 +36,12 @@ caveats: 'Open-weight but not open-source: the inference code is Apache-2.0, whi
 challengers:
 - name: Fish Audio Drama 3
   note: 'Highest-ranked open-weight model on the Artificial Analysis provider-voice
-    arena at 1280, ninth overall and ahead of Drama 3 Preview (1241) and the current
-    pick, Breeze TTS 2 (1231). Its Fish Audio Community Licence v1.0 allows commercial
-    use below US$500k annual revenue, unlike Breeze''s research-only weights, though
-    serving it to third parties as a voice or inference service needs a paid licence.
-    Budget for the hardware: 37.0 GB of engine weights on the default FP8 checkpoint
-    before KV cache and vocoder, or 20.8 GB on the official int4 GPTQ build.'
+    board at 1280, ahead of Drama 3 Preview (1241) and the former pick, Breeze TTS
+    2 (1231). Its community licence permits commercial self-hosting below US$500k
+    annual revenue, unlike Breeze''s research-only weights, though serving it to third
+    parties as a voice or inference service needs a paid licence. Budget the hardware:
+    37.0 GB of engine weights on the default FP8 checkpoint before KV cache and vocoder,
+    or 20.8 GB on the official int4 GPTQ build.'
 - name: StepFun StepAudio 2.5 TTS (Aug 2026)
   note: Still trails the pick on the Artificial Analysis provider-voice board, sitting
     at 1216 against Breeze TTS 2 on 1231, with Fish Audio Drama 3 (1280) and Drama
@@ -71,7 +71,7 @@ history:
 - name: Fish Audio S2 Pro
   from: 2026-03-09
   to: *id001
-last_reviewed: 2026-11-29
+last_reviewed: 2026-12-13
 watch:
   keywords:
   - tts

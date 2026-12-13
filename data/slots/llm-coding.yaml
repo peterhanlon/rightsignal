@@ -30,7 +30,16 @@ caveats: 'Vals'' Terminal-Bench 4.0 board, updated 19 November 2026, has Claude 
   from 87.64% to 79.77% on 2.1 and from that page''s 61.62% to 53.54% on 4.0, a lower
   base than the 65.15% now on the leaderboard — so check how hard your harness leans
   on retries.'
-challengers: []
+challengers:
+- name: Claude Fable 5.2
+  note: 'Fable 5.2 ties Claude Opus 5.5 at the top of the model entries on the official
+    Terminal-Bench 4.1 table (65.76%) and on Vals'' 19 November Terminal-Bench 4.0
+    board (65.15%), and beats it where the two separate: 49.1% vs 45.5% on repo-scale
+    FrontierCode 2.0 and 58.47 on Artificial Analysis''s Coding Agent Index v2.1,
+    where Opus 5.5 no longer shares the lead. Copilot Fusion leads Terminal-Bench
+    4.1 at 71.21% but is a Copilot router/harness entry rather than a model, and Gemini
+    4 Neon''s 58.64 tops the Coding Agent Index on that board alone. Margins are narrow,
+    so check your own harness.'
 history:
 - name: GPT-4
   from: 2023-08-01
@@ -62,7 +71,7 @@ history:
 - name: GPT-6 Astra
   from: *id001
   to: *id002
-last_reviewed: 2026-11-29
+last_reviewed: 2026-12-13
 watch:
   keywords:
   - coding model

@@ -33,6 +33,11 @@ caveats: 'Microsoft''s card for harrier-oss-v1-27b claims state-of-the-art on Mu
   board the pick sits third on 29 of 30 tasks, so treat it as a launch-day snapshot
   rather than a current win.'
 challengers:
+- name: Qwen3-Embedding-8B
+  note: First on all 30 tasks of the live RTEB beta multilingual board on a 23 November
+    2026 reading, with our pick third (scored on 29 of 30). Single board, single reading
+    so far, and no verified dimension, cost or licence detail yet, so the title holds
+    pending corroboration.
 - name: Harrier-OSS v1 27B
   note: Microsoft's card claims state-of-the-art on Multilingual MTEB v2 at release
     on a 74.3 average, with no task count or rival scores, and a 23 November 2026
@@ -46,15 +51,6 @@ challengers:
     Retriever collection, but the vendor states text-only embedding quality is unchanged
     from Nemotron 3 Embed, so there is no measured text-retrieval gain to move the
     title on.
-- name: EmbeddingGemma 2
-  note: 'Google''s open EmbeddingGemma 2, announced on 6 October 2026, is an Apache
-    2.0 on-device model (270M text-only, 740M with all encoders) mapping text, code,
-    images, video and audio into one 768-dimension space. NVIDIA''s October Nemotron
-    3.5 post benchmarks it head-to-head, but only on visual retrieval runs. On a 23
-    November 2026 reading of the live boards it ranks #60 on MTEB English v2 and #40
-    on Multilingual v2 while our pick has no complete score on either, and EmbeddingGemma
-    2 has no RTEB placing at all, so pure text retrieval is still not compared like
-    for like.'
 history:
 - name: OpenAI text-embedding-ada-002
   from: 2023-08-01
@@ -77,7 +73,7 @@ history:
 - name: voyage-4-large
   from: 2026-01-15
   to: 2026-07-16
-last_reviewed: 2026-11-29
+last_reviewed: 2026-12-13
 watch:
   keywords:
   - embedding

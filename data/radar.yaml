@@ -1,4 +1,94 @@
 radar:
+- name: GPT-6.3 Astra
+  maker: OpenAI
+  target: best overall LLM
+  released: 2026-12-11
+  status: in product
+  scored: true
+  note: 'OpenAI''s new flagship, positioned for the hardest reasoning work rather
+    than everyday chat. The predecessor, GPT-6.2 Astra, was reported to match expert
+    results on some simpler cryo-EM structure tasks in OpenAI''s own CryoAnalysisBench
+    work, which sets the bar this one is meant to clear. Nothing independent yet:
+    no third-party scores, no pricing or latency figures we can verify.'
+  sources:
+  - https://openai.com/index/introducing-gpt-6-3-astra
+  - https://openai.com/index/reconstructing-molecular-structures-with-ai
+  card: OpenAI's new flagship for the hardest work
+- name: Nano Banana 3
+  maker: Google DeepMind
+  target: best image generation
+  released: 2026-12-08
+  status: in product
+  scored: true
+  note: The next iteration of Google's consumer image model, pitched on precise creative
+    control rather than raw fidelity. It arrives as a product feature rather than
+    a weights release, so the only access is through Google's own surfaces. Control
+    claims are the whole proposition and remain entirely unverified outside DeepMind's
+    own demonstrations.
+  sources:
+  - https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+  card: Google's image model, pitched on fine control
+- name: cohere-transcribe-2.0
+  maker: Cohere Labs
+  target: best open-weight STT
+  released: 2026-12-04
+  status: weights out
+  scored: false
+  note: A multilingual open-weight transcription model published alongside a smaller
+    nano variant. Unusually for an open release it ships word-level timestamps and
+    forced alignment in the same model, which is the fiddly part most teams bolt on
+    separately. Word error rates against the usual leaderboard sets have not been
+    independently reproduced.
+  sources:
+  - https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+  - https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+  card: Open ASR with word timestamps and alignment
+- name: Qwen4-35B-A3B
+  maker: Alibaba Qwen
+  target: best open-weight LLM
+  released: 2026-12-03
+  status: weights out
+  scored: true
+  note: An Apache-2.0 mixture-of-experts model with roughly 3B active parameters and
+    native image-text input. Within two days of the weights appearing it had attracted
+    a shelf of community quantisations and derivatives, and Cloudflare's clef-2 is
+    already built on the same architecture. No independent evaluation yet, and the
+    active-parameter count tells us nothing about how it holds up on long agentic
+    work.
+  sources:
+  - https://huggingface.co/Qwen/Qwen4-35B-A3B
+  - https://huggingface.co/Cloudflare/clef-2
+  card: Apache-2.0 MoE, ~3B active, images in
+- name: Vidu-S3
+  maker: GensPI
+  target: best video generation
+  released: 2026-12-02
+  status: weights out
+  scored: false
+  note: An openly released video model covering image-to-video, video-to-video and
+    audio-driven avatars in a single set of weights. The repository claims real-time
+    generation, which would be the striking part if it holds on commodity hardware.
+    No independent timings, and no comparison yet against the current open video leaders
+    on motion coherence or duration.
+  sources:
+  - https://huggingface.co/GensPI/Vidu-S3
+  card: Open video weights claiming real-time output
+- name: Ideogram-4.6-dev
+  maker: Ideogram
+  target: best image generation
+  released: 2026-12-01
+  status: weights out
+  scored: false
+  note: An openly downloadable flow-matching DiT that handles both text-to-image and
+    image editing in one checkpoint. ComfyUI added support in v0.48.0, so it is usable
+    locally from day one, though the weights carry a custom licence rather than a
+    permissive one. Ideogram's traditional strength in text rendering has not been
+    independently re-measured for this version.
+  sources:
+  - https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+  - https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy
+  - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0
+  card: Open-weight DiT for generation and editing
 - name: Raon-1-mini
   maker: KRAFTON
   target: best small / on-device LLM
@@ -13,6 +103,20 @@ radar:
   sources:
   - https://huggingface.co/KRAFTON/Raon-1-mini
   card: KRAFTON's Apache-2.0 small model in MXFP8
+- name: Ergo
+  maker: Amazon FMR
+  target: best LLM for coding
+  released: 2026-11-23
+  status: weights out
+  scored: false
+  note: Amazon's first openly released mixture-of-experts model aimed squarely at
+    coding, published with evaluation results attached to the repository. Notably
+    it ships under a bespoke Amazon licence rather than a standard permissive one,
+    so commercial terms need reading before adoption. Self-reported numbers only;
+    nothing external has confirmed how it compares on real repository-scale tasks.
+  sources:
+  - https://huggingface.co/Amazon-FMR/Ergo
+  card: Amazon's open coding MoE, custom licence
 - name: ERNIE-5.5-Flash-Preview
   maker: Baidu
   target: best open-weight LLM
@@ -28,118 +132,3 @@ radar:
   sources:
   - https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview
   card: Baidu's ERNIE 5.5 MoE, weights out at preview
-- name: GigaChat4-708B-A41B
-  maker: Sber AI (ai-sage)
-  target: best open-weight LLM
-  released: 2026-11-20
-  status: weights out
-  scored: false
-  note: A 708B-parameter sparse mixture-of-experts instruct model with 41B active
-    parameters, shipped in FP8 with long-context, reasoning and function-calling claims.
-    It is among the largest openly published MoE checkpoints to date, which alone
-    makes it worth a look. Nothing is independently measured yet, and multilingual
-    quality outside Russian and English is unverified, as is whether anyone can serve
-    it affordably.
-  sources:
-  - https://huggingface.co/ai-sage/GigaChat4-708B-A41B
-  card: 708B MoE, 41B active, FP8 weights published
-- name: Gemini 4 Neon
-  maker: Google DeepMind
-  target: best overall LLM
-  released: 2026-11-18
-  status: in product
-  scored: false
-  note: A further member of the Gemini 4 family, announced the same day as Genie 4
-    and following Carbon and Hydrogen. The announcement carries no published specification
-    or benchmark detail in the material available, so even its positioning relative
-    to Gemini 4 Carbon is unclear. Worth watching only until someone runs it independently.
-  sources:
-  - https://deepmind.google/blog/introducing-gemini-4-neon/
-  card: Another Gemini 4 variant, details still thin
-- name: GPT-6.2 Astra
-  maker: OpenAI
-  target: best overall LLM
-  released: 2026-11-17
-  status: in product
-  scored: true
-  note: A point upgrade to OpenAI's frontier line, launched alongside a sibling named
-    Sol and rolled out across ChatGPT Work, Codex and the API. The claimed combination
-    is better professional output, coding and computer use at lower cost than GPT-6
-    Astra, and a companion post places an Astra for Law variant first in a 24-area
-    legal evaluation run by OpenAI itself. No third-party measurement of the coding
-    or agentic gains has appeared yet, and the division of labour between Astra and
-    Sol is not spelled out.
-  sources:
-  - https://openai.com/index/introducing-gpt-6-2-astra-sol
-  - https://openai.com/index/astra-law-6-2
-  card: OpenAI's point upgrade to the Astra line
-- name: Inkling-2-Mini
-  maker: Thinking Machines
-  target: best small / on-device LLM
-  released: 2026-11-17
-  status: weights out
-  scored: true
-  note: 'The smaller sibling to Inkling-2-Small: a mixture-of-experts model that takes
-    image and text input, shipped under Apache-2.0 with 8-bit checkpoints. Community
-    GGUF conversions appeared within three days, which says something about how readily
-    it runs locally. Nothing independent yet on quality per watt or how it holds up
-    against the current small-model field.'
-  sources:
-  - https://huggingface.co/thinkingmachines/Inkling-2-Mini
-  card: Apache-2.0 vision-capable MoE, built to run local
-- name: Hy4-flash
-  maker: Tencent
-  target: best open-weight LLM
-  released: 2026-11-17
-  status: weights out
-  scored: false
-  note: Tencent's fast Hunyuan 4 variant, a multimodal instruct MoE with safetensors
-    weights on Hugging Face. Notably it is a full fourth-generation Hunyuan release
-    put out as open weights rather than held back behind an API, though under a bespoke
-    licence rather than a standard permissive one. No published evaluations yet, and
-    the licence terms will matter as much as the scores for anyone deploying it.
-  sources:
-  - https://huggingface.co/tencent/Hy4-flash
-  card: Hunyuan 4's fast variant, weights on a custom licence
-- name: SenseNova-Loop-9B
-  maker: SenseTime
-  target: best small / on-device LLM
-  released: 2026-11-17
-  status: weights out
-  scored: false
-  note: 'A 9B bilingual multimodal model built as a looped transformer, reusing layers
-    at inference instead of adding depth. The architecture is the interesting part:
-    parameter count stays small while effective compute can be dialled up per query.
-    Whether that trades favourably against a conventional dense model of the same
-    size is entirely untested outside SenseTime.'
-  sources:
-  - https://huggingface.co/sensenova/SenseNova-Loop-9B
-  card: 9B looped transformer, depth traded for recompute
-- name: Gemini 4 Hydrogen
-  maker: Google DeepMind
-  target: best overall LLM
-  released: 2026-11-12
-  status: preview
-  scored: false
-  note: 'A new member of the Gemini 4 family, announced two days after Carbon became
-    generally available. The only verified fact so far is the announcement itself:
-    DeepMind has published nothing in the way of benchmark detail, pricing or availability
-    tiers alongside it. Whether Hydrogen sits above or beside Carbon, and how it behaves
-    on long-horizon reasoning, is entirely unproven.'
-  sources:
-  - https://deepmind.google/blog/introducing-gemini-4-hydrogen/
-  card: New Gemini 4 tier, announced with no numbers yet
-- name: ZONOS3-Mini
-  maker: Zyphra
-  target: best open-weight TTS
-  released: 2026-11-09
-  status: weights out
-  scored: false
-  note: 'The small member of Zyphra''s third-generation Zonos speech synthesis line,
-    with multilingual voice cloning and both safetensors and GGUF weights at launch.
-    Shipping quantised GGUF on day one is the striking part: it is aimed squarely
-    at local, CPU-friendly deployment. Intelligibility and speaker-similarity scores
-    against the incumbent open models have not been published or independently measured.'
-  sources:
-  - https://huggingface.co/Zyphra/ZONOS3-Mini
-  card: Zonos 3 in a small size, GGUF weights from day one
