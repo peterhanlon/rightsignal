@@ -70,7 +70,7 @@ history:
 - name: GPT-6 Astra
   from: *id001
   to: *id002
-last_reviewed: 2026-12-13
+last_reviewed: 2026-12-20
 watch:
   keywords:
   - coding model

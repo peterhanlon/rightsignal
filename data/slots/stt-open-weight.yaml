@@ -39,6 +39,11 @@ caveats: 'Nothing on the board that ranks ARK first is independently verified: a
   average WER over the same eight public sets, but note it ships under CC BY 4.0,
   not Apache-2.0.'
 challengers:
+- name: Salesforce SOV-Transcribe-1
+  note: Apache-2.0 and the most accurate open-weights model on Artificial Analysis
+    at 2.28% AA-WER, but that index is a three-dataset duration-weighted blend and
+    it has no row on the official Open ASR Leaderboard, where Oruk's Fourier 2B leads
+    single-model open-weights at 5.52%.
 - name: Voxtral Small Transcribe 3
   note: 'Artificial Analysis has it among the leading non-streaming entries at roughly
     2.1% AA-WER, having entered at #3 on launch, but that index is AA-WER v2.2, a
@@ -60,16 +65,6 @@ challengers:
     board that ARK-ASR-3B tops at 4.76 mean WER. Worth a look if you need streaming
     speaker-attributed transcription, but you cannot yet compare it like-for-like
     on WER.'
-- name: Qwen3.5 Omni Flash / Plus
-  note: Qwen3.5 Omni Flash remains well off the pace on Artificial Analysis' non-streaming
-    board, whose AA-WER v2.2 index is an audio-duration-weighted mean of just three
-    datasets (AA-AgentTalk, VoxPopuli-Cleaned-AA, Earnings22-Cleaned-AA) and so is
-    not comparable with the Hugging Face eight-set mean quoted in this slot. Qwen3.5
-    Omni Plus no longer shows in the board's summary table, so treat its 3.5% as unconfirmed
-    until it reappears. Neither variant has a row on the official Open ASR Leaderboard,
-    now re-based to v1.16.3 over nine datasets on H200 BF16 and led among single-model
-    open-weights by Oruk's Fourier 2B at 5.52%, nor on the self-reported eval-results
-    board that ARK-ASR-3B tops at 4.76 mean WER.
 history:
 - name: Whisper large-v2
   from: 2023-08-01
@@ -89,7 +84,7 @@ history:
 - name: Granite Speech 4.1 2B
   from: 2026-04-29
   to: 2026-06-22
-last_reviewed: 2026-12-13
+last_reviewed: 2026-12-20
 watch:
   keywords:
   - stt

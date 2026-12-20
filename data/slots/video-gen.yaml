@@ -35,6 +35,10 @@ caveats: 'The lead is now a tie at best: Wan 3.0 is third on text-to-video with 
   1080P tier at $0.20 per second; 480P runs at $0.05 per second, with lower rates
   in some regions.'
 challengers:
+- name: Muse Video 2 (720p)
+  note: 'Debuts at #1 on AA''s text-to-video board (1260 against Wan 3.0''s 1169,
+    now sixth) — a 91-point gap to third place, but a single first-day reading with
+    nothing yet on native audio, clip length, licence or availability.'
 - name: Agnes Video 3.0 Preview
   note: 'Now #1 on AA''s with-audio text-to-video board (1175 against Wan 3.0''s 1171),
     not the silent board, which Utopai X still leads on 1145 — and the gap sits well
@@ -66,7 +70,7 @@ history:
 - name: Gemini Omni Flash
   from: 2026-06-30
   to: *id001
-last_reviewed: 2026-12-13
+last_reviewed: 2026-12-20
 watch:
   keywords:
   - video generation

@@ -35,6 +35,12 @@ caveats: 'Artificial Analysis has scored the pick on Intelligence Index v5.0.2 a
   Inkling 2 Mini carries a roughly 20GB footprint and a 32GB-RAM Mac recommendation
   from its makers.'
 challengers:
+- name: Muse Glimmer 1.5
+  note: 'New #1 on Artificial Analysis''s small open board at 324, clear of Qwen4
+    35B A3B''s 305 and well above the pick, which is outside that top ten. But this
+    is a single first reading, and there is no public figure yet for parameter count,
+    licence, quantised build size or memory footprint — so whether it clears this
+    slot''s 16GB budget, and how its tool-calling survives 4-bit, is unknown.'
 - name: Qwen4 35B A3B
   note: 'Still the strongest small open model on Artificial Analysis: 25 at xhigh
     on Intelligence Index v5.0.2, with 23 at both high and low and 14 non-reasoning,
@@ -52,13 +58,6 @@ challengers:
     is fit: Thinking Machines puts the total memory footprint at roughly 20GB and
     supports Macs with at least 32GB of RAM via Ollama, over this slot''s 16GB budget,
     and there are still no tool-calling-under-quantisation numbers.'
-- name: Qwen3.8 27B
-  note: Scores 20 at xhigh on Artificial Analysis's Intelligence Index v5.0.2, with
-    18 at medium, 16 at low and 10 non-reasoning — level with Nanbeige4.3-33B and
-    Inkling 2 Mini, and well clear of the pick, which that board now scores at 4.
-    The older 300-odd point figures were on the pre-v5 scale and no longer apply.
-    It remains a dense 27B, so it decodes far slower than the pick's 3.8B active parameters
-    and a 4-bit build leaves no headroom on a 16GB machine.
 history:
 - name: Llama 2 13B Chat
   from: 2023-08-01
@@ -87,7 +86,7 @@ history:
 - name: Qwen3.5-9B
   from: 2026-03-02
   to: 2026-04-02
-last_reviewed: 2026-12-13
+last_reviewed: 2026-12-20
 watch:
   keywords:
   - small model

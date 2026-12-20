@@ -1,4 +1,76 @@
 radar:
+- name: Nemotron-Labs-Cascade-3-30B-A3B
+  maker: NVIDIA
+  target: best LLM for coding
+  released: 2026-12-18
+  status: weights out
+  scored: false
+  note: 'A 30B mixture-of-experts with roughly 3B active parameters, built on the
+    Nemotron-H hybrid architecture and pitched explicitly at agentic coding and tool
+    use. The striking element is the active-parameter count: NVIDIA is claiming agentic
+    coding behaviour from a model that activates about 3B weights per token. It requires
+    custom code to run, and no independent agentic coding evaluation has been published.'
+  sources:
+  - https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+  card: NVIDIA's 3B-active MoE aimed at agentic coding
+- name: NemoChonk-Flash-422B-A24B-Preview
+  maker: Mistral AI
+  target: best open-weight LLM
+  released: 2026-12-16
+  status: weights out
+  scored: false
+  note: 'The larger of two preview releases in Mistral''s NemoChonk family, a 422B
+    sparse mixture-of-experts with roughly 24B active parameters and vision input.
+    The verified point of interest is the scale: this is among the largest open-weight
+    checkpoints Mistral has published, with vLLM support declared on the card. It
+    carries a preview label, and nothing independent yet exists on quality, serving
+    cost or stability at that size.'
+  sources:
+  - https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+  card: Mistral's 422B MoE preview, 24B active, weights out
+- name: NemoChonk-Nano-95B-A7B-Preview
+  maker: Mistral AI
+  target: best open-weight LLM
+  released: 2026-12-16
+  status: weights out
+  scored: false
+  note: 'The smaller sibling in the same NemoChonk preview drop: 95B total parameters
+    with about 7B active, multimodal input and nine declared languages. The sparsity
+    ratio is the notable fact, as it puts frontier-style architecture within reach
+    of a single well-specified node. Preview status means the weights may change,
+    and no third-party benchmark results are available.'
+  sources:
+  - https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+  card: 95B MoE with 7B active, multimodal, preview weights
+- name: caramel-2
+  maker: naklecha
+  target: best open-weight TTS
+  released: 2026-12-16
+  status: weights out
+  scored: false
+  note: 'An English text-to-speech model shipped as MLX safetensors under Apache 2.0,
+    targeted squarely at Apple silicon rather than datacentre GPUs. The verified detail
+    is the format choice: it is distributed MLX-first, so it runs locally on a Mac
+    without conversion. Voice quality, speaker coverage and latency have not been
+    measured by anyone outside the project.'
+  sources:
+  - https://huggingface.co/naklecha/caramel-2
+  card: Apache 2.0 English TTS, MLX-first for Apple silicon
+- name: DeepSeek-V4.1-Flash-1214
+  maker: DeepSeek
+  target: best open-weight LLM
+  released: 2026-12-12
+  status: weights out
+  scored: false
+  note: A multimodal (image-text-to-text) release in DeepSeek's V4.1 line, published
+    under an MIT licence with FP8 and 8-bit checkpoints alongside the full weights.
+    The striking verified detail is the licence and the fact that deployable quantised
+    variants shipped at the same time as the base repository. No independent evaluation
+    has yet confirmed how the Flash variant compares with the larger open-weight field
+    on reasoning or long-context work.
+  sources:
+  - https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+  card: MIT-licensed DeepSeek V4.1 Flash, FP8 from day one
 - name: GPT-6.3 Astra
   maker: OpenAI
   target: best overall LLM
@@ -14,6 +86,36 @@ radar:
   - https://openai.com/index/introducing-gpt-6-3-astra
   - https://openai.com/index/reconstructing-molecular-structures-with-ai
   card: OpenAI's new flagship for the hardest work
+- name: Muse-Glimmer-1.5-30B
+  maker: Meta
+  target: best open-weight LLM
+  released: 2026-12-10
+  status: weights out
+  scored: false
+  note: A 30B multimodal chat model released under Apache 2.0, with official GGUF
+    conversions published alongside the safetensors repository. The permissive licence
+    on a model of this size is the concrete fact worth noting, since it clears most
+    commercial redistribution questions. Whether it actually competes with the current
+    open-weight leaders on reasoning or tool use remains untested outside the maker's
+    own card.
+  sources:
+  - https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+  - https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF
+  card: Apache 2.0 30B multimodal from Meta, GGUF included
+- name: Gemini Helium
+  maker: Google DeepMind
+  target: best overall LLM
+  released: 2026-12-08
+  status: preview
+  scored: false
+  note: A newly announced addition to the Gemini line, introduced on the DeepMind
+    blog in December. The only firm fact at present is the announcement itself; Google
+    has not accompanied it with published capability figures in the material seen
+    here. Positioning relative to the existing Gemini 4 releases, availability and
+    pricing all remain unclear, so treat it as a name to watch rather than a contender.
+  sources:
+  - https://deepmind.google/blog/introducing-gemini-helium/
+  card: New Gemini line member announced, details thin
 - name: Nano Banana 3
   maker: Google DeepMind
   target: best image generation
@@ -89,46 +191,3 @@ radar:
   - https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy
   - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0
   card: Open-weight DiT for generation and editing
-- name: Raon-1-mini
-  maker: KRAFTON
-  target: best small / on-device LLM
-  released: 2026-11-24
-  status: weights out
-  scored: false
-  note: A compact instruct model from the Korean games company KRAFTON, released under
-    Apache 2.0 with MXFP8 weights. The notable detail is the native low-precision
-    format, which points squarely at cheap on-device inference rather than server
-    deployment. Parameter count, context length and any benchmark standing are all
-    unconfirmed from the release itself.
-  sources:
-  - https://huggingface.co/KRAFTON/Raon-1-mini
-  card: KRAFTON's Apache-2.0 small model in MXFP8
-- name: Ergo
-  maker: Amazon FMR
-  target: best LLM for coding
-  released: 2026-11-23
-  status: weights out
-  scored: false
-  note: Amazon's first openly released mixture-of-experts model aimed squarely at
-    coding, published with evaluation results attached to the repository. Notably
-    it ships under a bespoke Amazon licence rather than a standard permissive one,
-    so commercial terms need reading before adoption. Self-reported numbers only;
-    nothing external has confirmed how it compares on real repository-scale tasks.
-  sources:
-  - https://huggingface.co/Amazon-FMR/Ergo
-  card: Amazon's open coding MoE, custom licence
-- name: ERNIE-5.5-Flash-Preview
-  maker: Baidu
-  target: best open-weight LLM
-  released: 2026-11-23
-  status: preview
-  scored: false
-  note: A preview release of Baidu's ERNIE 5.5 line as an open-weight mixture-of-experts
-    model, pitched at agentic and tool-using work in English and Chinese. The striking
-    part is that a flagship-family Chinese model is being published with downloadable
-    weights at preview stage rather than held behind an API. No independent evaluation
-    yet, and the preview label leaves both the final configuration and licence terms
-    unsettled.
-  sources:
-  - https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview
-  card: Baidu's ERNIE 5.5 MoE, weights out at preview

@@ -63,7 +63,7 @@ history:
 - name: GPT-Image-2.5-Sunburst
   from: *id001
   to: *id002
-last_reviewed: 2026-12-13
+last_reviewed: 2026-12-20
 watch:
   keywords:
   - image generation

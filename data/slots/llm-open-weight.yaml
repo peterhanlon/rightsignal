@@ -32,7 +32,10 @@ caveats: 'Artificial Analysis has moved past the v5.0 run quoted at launch: the 
   its weights are not available. The pick''s own weights went up on Hugging Face on
   2 November 2026 under the custom Kimi K3.1 Pro Licence — not MIT — so read the LICENSE
   file in the repo before you deploy.'
-challengers: []
+challengers:
+- name: DeepSeek-V4.1-Flash-1214
+  note: MIT-licensed, weights ungated since 14 December; far cheaper to serve than
+    the pick, but no independent Intelligence Index score yet.
 history:
 - name: Llama 2 70B Chat
   from: 2023-08-01
@@ -76,7 +79,7 @@ history:
 - name: DeepSeek-V4.1-Flash-1017
   from: *id002
   to: *id003
-last_reviewed: 2026-12-13
+last_reviewed: 2026-12-20
 watch:
   keywords:
   - open weight

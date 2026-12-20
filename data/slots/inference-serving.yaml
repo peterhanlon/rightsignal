@@ -47,7 +47,7 @@ challengers:
     with vLLM''s guided decoding rather than clearly ahead, so the decision comes
     down to your prefix overlap. Now on v1.0.0, released 4 December 2026.'
 history: []
-last_reviewed: 2026-12-13
+last_reviewed: 2026-12-20
 watch:
   keywords:
   - inference server

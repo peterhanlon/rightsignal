@@ -36,13 +36,13 @@ caveats: 'Microsoft''s card for harrier-oss-v1-27b claims state-of-the-art on Mu
   as snapshots on bases that are no longer live.'
 challengers:
 - name: Qwen3-Embedding-8B
-  note: 'Ranked first overall on the live RTEB beta multilingual board on a 23 November
+  note: Ranked first overall on the live RTEB beta multilingual board on a 23 November
     2026 reading, at 0.6937 mean nDCG@10, and one of only two models then scored on
-    all 30 tasks, with our pick third on 29 of 30. RTEB ranks by Borda count of per-task
-    ranks, so that is a board position rather than a win on every task, and the board
-    has since grown to 34 tasks over 26 languages, so the standings need re-reading.
-    The practicalities are not in doubt: the card gives Apache-2.0 weights, a 32K
-    context and up to 4,096 dimensions, user-definable down to 32.'
+    every task in the benchmark. Apache-2.0 weights, a 32K context and up to 4,096
+    dimensions user-definable down to 32 make the dimension/cost trade-off the easiest
+    of the leading open models to tune. Note RTEB ranks by Borda count of per-task
+    ranks, and the board has since grown to 34 tasks over 26 languages without a fresh
+    reading.
 - name: Harrier-OSS v1 27B
   note: Microsoft's card claims state-of-the-art on Multilingual MTEB v2 at release
     on a 74.3 average, with no task count or rival scores, and a 23 November 2026
@@ -78,7 +78,7 @@ history:
 - name: voyage-4-large
   from: 2026-01-15
   to: 2026-07-16
-last_reviewed: 2026-12-13
+last_reviewed: 2026-12-20
 watch:
   keywords:
   - embedding
