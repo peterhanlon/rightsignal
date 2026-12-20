@@ -36,15 +36,20 @@ caveats: 'The lead is now a tie at best: Wan 3.0 is third on text-to-video with 
   in some regions.'
 challengers:
 - name: Muse Video 2 (720p)
-  note: 'Debuts at #1 on AA''s text-to-video board (1260 against Wan 3.0''s 1169,
-    now sixth) — a 91-point gap to third place, but a single first-day reading with
-    nothing yet on native audio, clip length, licence or availability.'
+  note: Leads AA's text-to-video with-audio board on 1260, 51 clear of PixVerse V7
+    on 1209 and 63 clear of HappyWan on 1197, and it also tops the silent board (1248)
+    and video editing (1255). Meta shipped it on 16 December 2026 with native synced
+    audio and 4-30 second clips at 720p, callable through the Meta Model API at $4.80
+    per minute - a third of Wan 3.0's rate. Vote counts are only a few days deep and
+    we have not verified its licence terms, so treat the margin as provisional and
+    read Meta's API terms before commercial work.
 - name: Agnes Video 3.0 Preview
-  note: 'Now #1 on AA''s with-audio text-to-video board (1175 against Wan 3.0''s 1171),
-    not the silent board, which Utopai X still leads on 1145 — and the gap sits well
-    inside the confidence intervals. It is a research preview capped at 15 seconds
-    of 1080p per clip, so it will not cover Wan 3.0''s 30-second single-pass jobs.
-    At $4.80 per minute against Wan''s $12 it is worth a bake-off on short hero shots.'
+  note: Topped AA's with-audio text-to-video board briefly after its December launch,
+    but now sits fourth on 1174 behind Muse Video 2 (1260), PixVerse V7 (1209) and
+    HappyWan (1197), and it is outside the top five on the silent board that Muse
+    Video 2 leads on 1248. It is still a research preview capped at 15 seconds of
+    native 1080p per clip, so it will not cover 30-second single-pass jobs. At $4.80
+    per minute against Wan's $12 it remains worth a bake-off on short hero shots.
 history:
 - name: Runway Gen-2
   from: 2023-06-07

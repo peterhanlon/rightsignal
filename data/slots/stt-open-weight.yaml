@@ -56,15 +56,15 @@ challengers:
     entry at 2.28%, so the licence and weight availability this slot needs remain
     unverified.'
 - name: microsoft/VibeVoice-ASR-Streaming-7B
-  note: 'The MIT licence, ten-language support and sub-0.104 real-time factor quoted
-    here all come from Microsoft''s own card and streaming technical report, so treat
-    them as vendor figures rather than measured ones. The model has no row on either
-    independently run surface: not on the official Open ASR Leaderboard Space, which
-    now runs v1.16.3 over nine datasets on H200 BF16 and is led among single-model
-    open-weights by Oruk''s Fourier 2B at 5.52%, nor on the self-reported eval-results
-    board that ARK-ASR-3B tops at 4.76 mean WER. Worth a look if you need streaming
-    speaker-attributed transcription, but you cannot yet compare it like-for-like
-    on WER.'
+  note: The MIT licence, ten-language support and sub-0.104 real-time factor quoted
+    here all come from Microsoft's own card and streaming technical report, so treat
+    them as vendor figures rather than measured ones. The model has no row on the
+    official Open ASR Leaderboard Space, which runs v1.16.3 over nine datasets on
+    H200 BF16 and is led among single-model open-weights by Oruk's Fourier 2B at 5.52%,
+    and none on the separate self-reported eval-results board that ARK-ASR-3B tops
+    at 4.76 mean WER, which is contributor-reported rather than independently run.
+    Worth a look if you need streaming speaker-attributed transcription, but you cannot
+    yet compare it like-for-like on WER.
 history:
 - name: Whisper large-v2
   from: 2023-08-01

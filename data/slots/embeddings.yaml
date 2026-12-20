@@ -14,42 +14,47 @@ pick:
   url: https://huggingface.co/nvidia/Nemotron-3-Embed-8B-BF16
   licence: OpenMDW-1.1
   why: 'NVIDIA''s model card puts Nemotron-3-Embed-8B-BF16 top of the multilingual
-    RTEB board as of 16 July 2026, on a headline 78.46 average NDCG@10 across the
-    16 public RTEB tasks the card reports, plus 75.45 on MMTEB Retrieval. The card
-    also confirms 34 evaluated languages, a 32,768-token maximum sequence length and
-    4,096-dimension vectors you can slice to 2,048 or 1,024 and re-normalise, with
-    weights under OpenMDW-1.1 and 1B BF16 and NVFP4 checkpoints for cheaper serving.
-    Mind the basis before you quote it: the live RTEB(beta) multilingual board now
-    lists 34 tasks over 26 languages, ranks by Borda count of per-task ranks rather
-    than by mean score, and has had its private column temporarily removed since January
-    2026, so the 78.46 rests on a vendor snapshot of a smaller open-task view rather
-    than a current live-board placing.'
-caveats: 'Microsoft''s card for harrier-oss-v1-27b claims state-of-the-art on Multilingual
-  MTEB v2 at release on a 74.3 average (0.6b 69.0), with no task count or rival scores
-  given, and Harrier still publishes no RTEB figure. The Prompt20 compilation of 18
-  November 2026 puts Harrier first on a 74.27 MTEB average and 78.27 retrieval nDCG@10,
-  ahead of Tencent''s KaLM-Embedding-Gemma3-12B-2511 on 72.3 and 75.7, with our pick
-  third on retrieval at 75.5. Our 78.46 is NVIDIA''s own 16-task public RTEB subset,
-  not a live-board placing: on a 23 November 2026 reading of what was then a 30-task
-  RTEB beta board the pick sat third with 29 of 30 tasks scored, behind Qwen3-Embedding-8B,
-  and the board has since grown to 34 tasks over 26 languages, so treat both numbers
-  as snapshots on bases that are no longer live.'
+    RTEB board as of 16 July 2026, on 78.46 average NDCG@10 over the 16 public RTEB
+    tasks the card reports, plus 75.45 on MMTEB Retrieval; the card also confirms
+    34 evaluated languages, a 32,768-token maximum sequence length and 4,096-dimension
+    vectors you can slice to 2,048 or 1,024 and re-normalise, under OpenMDW-1.1 with
+    1B BF16 and NVFP4 checkpoints for cheaper serving. Mind the basis before you quote
+    it: RTEB(beta) remains a 30-task multilingual board (17 public, 13 private, 22
+    languages) ranked by Borda count of per-task ranks rather than mean score, with
+    the private column temporarily removed since January 2026, so 78.46 is a vendor
+    snapshot of a smaller open-task view rather than a current live-board placing.
+    NVIDIA''s own December technical report re-states these weights on the current
+    split at 74.57 public and 86.13 private nDCG@10, from a 30 November 2026 leaderboard
+    export.'
+caveats: Microsoft's harrier-oss-v1-27b claims state of the art on Multilingual MTEB
+  v2 at release on a 74.3 average (0.6b 69.0), and its announcement does give the
+  basis - an average over 131 tasks, Borda rank 1, against a 72.3 prior leader - though
+  Harrier still publishes no RTEB figure. A 23 November 2026 reading of the MTEB leaderboard
+  has Harrier first on Multilingual v2 at 0.7427 with the top retrieval column at
+  0.7827, while our pick has no complete run on that board, so the 75.45 we quote
+  for it is NVIDIA's own MMTEB Retrieval evaluation and not a like-for-like row. On
+  RTEB, still 30 tasks (17 public, 13 private), that same reading put the pick third
+  with 29 of 30 scored, behind Qwen3-Embedding-8B and a voyage-4-large 2,048-dimension
+  configuration, and NVIDIA's 30 November export gives it 74.57 public and 86.13 private,
+  with Octen-Embedding-8B ahead on the public tasks.
 challengers:
 - name: Qwen3-Embedding-8B
-  note: Ranked first overall on the live RTEB beta multilingual board on a 23 November
-    2026 reading, at 0.6937 mean nDCG@10, and one of only two models then scored on
-    every task in the benchmark. Apache-2.0 weights, a 32K context and up to 4,096
-    dimensions user-definable down to 32 make the dimension/cost trade-off the easiest
-    of the leading open models to tune. Note RTEB ranks by Borda count of per-task
-    ranks, and the board has since grown to 34 tasks over 26 languages without a fresh
-    reading.
+  note: Ranked first overall on the live RTEB(beta) multilingual board on a 23 November
+    2026 reading, and one of only two models then scored on every task. The 0.6937
+    nDCG@10 usually quoted matches NVIDIA's 30 November figure for the 17 public tasks,
+    against 78.38 on the 13 private ones, so check which basis a number sits on before
+    comparing. Apache-2.0 weights, a 32K context and up to 4,096 dimensions user-definable
+    down to 32 make the dimension/cost trade-off the easiest of the leading open models
+    to tune, and note RTEB is still a 30-task, 22-language board ranked by Borda count
+    of per-task ranks rather than by mean score.
 - name: Harrier-OSS v1 27B
-  note: Microsoft's card claims state-of-the-art on Multilingual MTEB v2 at release
-    on a 74.3 average, with no task count or rival scores, and a 23 November 2026
-    reading of the live MTEB leaderboard now ranks harrier-oss-v1-27b first on Multilingual
-    v2, so this is no longer just one third-party list. The Prompt20 compilation of
-    18 November 2026 agrees, placing it first on a 74.27 MTEB average and 78.27 retrieval
-    nDCG@10 against our pick's 75.5. It still has no complete RTEB run, so the slot's
+  note: Microsoft claims state of the art on Multilingual MTEB v2 at release on a
+    74.3 average, and its announcement does give the basis - an average over 131 tasks
+    with Borda rank 1 against a 72.3 prior leader - while a 23 November 2026 reading
+    of the live MTEB leaderboard still has harrier-oss-v1-27b first on Multilingual
+    v2 at 0.7427, with the board's highest retrieval column at 0.7827. Our pick has
+    no complete run on that board, so its 75.45 is NVIDIA's own MMTEB Retrieval figure
+    rather than a comparable row. Harrier still has no complete RTEB run, so the slot's
     principal criterion remains untested for it.
 - name: Nemotron-3.5-Embed-8B-BF16
   note: Released 21 October 2026 and now the current generation in NVIDIA's Nemotron

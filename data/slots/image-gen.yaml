@@ -24,13 +24,13 @@ pick:
     text-to-image 1,429 to 1,415, so the 2.6 upgrade remains unproven at like-for-like
     settings there.'
 caveats: 'The pick only clearly leads one board: on Artificial Analysis''s editing
-  board it is second on 1,211, a statistical tie with MAI-Image-2.7 on 1,217, and
+  board it is second on 1,211, a statistical tie with MAI-Image-2.7 on 1,218, and
   that rival costs $34.82 per 1,000 images against $210.72 here, while Google''s Nano
-  Banana 3, out on 8 December, is fifth there on 1,189 for $33.60. Arena rates only
+  Banana 3, out on 8 December, is sixth there on 1,189 for $33.60. Arena rates only
   the Medium tier of 2.6, and there GPT-Image-2.5 Sunburst still leads both text-to-image
-  (1,429) and single-image edit (1,518), so the 2.6 upgrade is not yet proven at like-for-like
+  (1,428) and single-image edit (1,518), so the 2.6 upgrade is not yet proven at like-for-like
   settings. Anyone still on GPT Image 2 (high) has no reason to stay: it has slipped
-  to sixteenth on AA''s editing board on 1,144 while costing $211.00 per 1,000 images.'
+  to sixteenth on AA''s editing board on 1,145 while costing $211.00 per 1,000 images.'
 challengers: []
 history:
 - name: Midjourney v5.2

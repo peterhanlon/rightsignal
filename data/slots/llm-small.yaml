@@ -23,41 +23,43 @@ pick:
     full 256K. The pick is about deployability: Apache-2.0 weights, QAT builds sized
     for laptops, native function calling and image input, rather than raw benchmark
     score.'
-caveats: 'Artificial Analysis has scored the pick on Intelligence Index v5.0.2 and
-  it does not flatter it: Gemma 4 26B A4B (reasoning) sits at 4, at the lower end
-  of open-weights models in the 4B-40B class against a median of 14, while Qwen3.8
-  27B (xhigh), Nanbeige4.3-33B and Thinking Machines'' Apache-2.0 Inkling 2 Mini all
-  score 20 and Qwen4 35B A3B leads on 25. The one exception is the non-reasoning variant,
-  scored at an estimated 13 against a median of 6 for comparable models and ahead
-  of Qwen3.8 27B''s 10, so the gap is about reasoning effort rather than the whole
-  board. What still argues for the pick is fit: Unsloth''s dynamic UD-Q4_K_XL QAT
-  build is 14.2GB and wants about 15GB of total memory at roughly 8K context, whereas
-  Inkling 2 Mini carries a roughly 20GB footprint and a 32GB-RAM Mac recommendation
-  from its makers.'
+caveats: 'Artificial Analysis now scores this class on Intelligence Index v5.1, where
+  Meta''s Muse Glimmer 1.5 (xhigh) leads small open-weights models at 31 against a
+  class median of 17 and Qwen4 35B A3B sits around 24, while the pick remains at the
+  bottom of the 4B-40B class: you are buying fit, not reasoning quality. The separate
+  Progress Index v1 board tells the same story, with Muse Glimmer 1.5 on 324, Qwen4
+  35B A3B on 305 at xhigh, Inkling 2 Mini on 300 and Nanbeige4.3-33B on 299. What
+  still argues for the pick is memory: LM Studio lists Gemma 4 26B A4B at a 16GB minimum
+  against 22GB for Qwen4 35B A3B, so it is the only one of these that plausibly lands
+  inside this slot''s budget.'
 challengers:
 - name: Muse Glimmer 1.5
-  note: 'New #1 on Artificial Analysis''s small open board at 324, clear of Qwen4
-    35B A3B''s 305 and well above the pick, which is outside that top ten. But this
-    is a single first reading, and there is no public figure yet for parameter count,
-    licence, quantised build size or memory footprint — so whether it clears this
-    slot''s 16GB budget, and how its tool-calling survives 4-bit, is unknown.'
+  note: 'Meta released it on 18 December 2026 and it now tops Artificial Analysis''s
+    small open board on both measures: 31 on Intelligence Index v5.1 against a class
+    median of 17, and 324 on Progress Index v1 ahead of Qwen4 35B A3B''s 305. The
+    headline specs are public, at 30B total parameters, dense rather than MoE, Apache-2.0
+    and 1M context, so it is not an unknown quantity, but a dense 30B is a harder
+    fit for 16GB than a sparse MoE. What is still missing is the part this slot cares
+    about: no published quantised build sizes, no measured memory footprint and no
+    tool-calling-under-quantisation results.'
 - name: Qwen4 35B A3B
-  note: 'Still the strongest small open model on Artificial Analysis: 25 at xhigh
-    on Intelligence Index v5.0.2, with 23 at both high and low and 14 non-reasoning,
-    ahead of Inkling 2 Mini and Nanbeige4.3-33B on 20 and well clear of the pick''s
-    4. The older 300-odd figures were on the pre-v5 scale and no longer apply. The
-    catch is fit: it is a 35B-total, 3B-active Apache-2.0 MoE whose compressed builds
-    need roughly 18-25GB per Unsloth''s deployment guide and early hardware testing,
-    so it wants a 24GB Mac or a 32GB Windows laptop rather than this slot''s 16GB
-    budget, and there are still no tool-calling-under-quantisation numbers.'
+  note: 'No longer the leader: Artificial Analysis puts it around 24 at xhigh on Intelligence
+    Index v5.1, behind Muse Glimmer 1.5''s 31, and at 305 on the separate Progress
+    Index v1 board, with 301 at both high and low. Those 300-odd numbers are current
+    Progress Index scores rather than a retired pre-v5 scale; the two boards simply
+    run on different units. The catch is still fit: it is a 35B-total, 3B-active Apache-2.0
+    MoE with a 1M-token context, and LM Studio puts its minimum system memory at 22GB,
+    above this slot''s 16GB budget, with no tool-calling-under-quantisation numbers
+    published.'
 - name: Inkling 2 Mini
-  note: 'Scores 20 on Artificial Analysis''s Intelligence Index v5.0.2, level with
-    Nanbeige4.3-33B and Qwen3.8 27B (xhigh) rather than leading them — the old 300/299/298
-    figures were on the pre-v5 scale and no longer apply. The pick is now scored on
-    that same board at 4, so the quality gap runs firmly against the pick. The catch
-    is fit: Thinking Machines puts the total memory footprint at roughly 20GB and
-    supports Macs with at least 32GB of RAM via Ollama, over this slot''s 16GB budget,
-    and there are still no tool-calling-under-quantisation numbers.'
+  note: 'Artificial Analysis scores it 300 on the Progress Index v1 small open board,
+    a nose ahead of Nanbeige4.3-33B''s 299 but behind Qwen4 35B A3B on 305 and Muse
+    Glimmer 1.5 on 324; those figures are current, not a retired pre-v5 scale, and
+    the Intelligence Index has itself moved to v5.1. It is a 26B-total, 5.4B-active
+    MoE with a 1M-token context, so it still outranks the pick on quality. The catch
+    is fit: it is a heavier model than the pick''s 16GB-capable build, Thinking Machines
+    point Mac users at larger-memory machines, and there are still no tool-calling-under-quantisation
+    numbers.'
 history:
 - name: Llama 2 13B Chat
   from: 2023-08-01

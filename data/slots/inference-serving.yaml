@@ -15,9 +15,9 @@ pick:
   url: https://github.com/vllm-project/vllm
   licence: Apache-2.0
   why: 'Spheron''s like-for-like H100 runs on Llama 3.3 70B FP8 (three-engine post
-    published March 2026, last updated 29 November 2026; two-engine post published
-    June 2026, last updated 8 December 2026) put SGLang about 1-4% ahead of vLLM on
-    unique-prompt traffic, a gap Spheron itself puts down to run-to-run variance.
+    published 23 March 2026, last updated 17 December 2026; two-engine post published
+    23 June 2026, last updated 15 December 2026) put SGLang about 1-4% ahead of vLLM
+    on unique-prompt traffic, a gap Spheron itself puts down to run-to-run variance.
     Both runs are already out of date: they used vLLM v0.18.0 on the legacy model
     runner, before Model Runner V2 became the default for all dense models in v0.25.0
     (11 July 2026) and for every model in v0.29.0 (9 September 2026), and SGLang v0.5.9,
@@ -43,9 +43,10 @@ challengers:
 - name: SGLang
   note: 'Near-parity with vLLM on unique-prompt traffic in Spheron''s H100 run, with
     the real edge on shared prefixes: 37% lower TTFT p50 at 50 concurrent requests
-    when 80% of requests share a 512-token prefix. Structured output is competitive
-    with vLLM''s guided decoding rather than clearly ahead, so the decision comes
-    down to your prefix overlap. Now on v1.0.0, released 4 December 2026.'
+    when 80% of requests share a 512-token prefix. Both engines default to xgrammar
+    for structured output, but Spheron measures SGLang ahead once the grammar cache
+    is warm - 2-6% added latency against vLLM''s 6-42% on nested schemas - while SGLang
+    pays more on cold schemas at 8-24%. Now on v1.0.0, released 4 December 2026.'
 history: []
 last_reviewed: 2026-12-20
 watch:

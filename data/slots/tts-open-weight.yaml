@@ -35,21 +35,24 @@ caveats: 'Open-weight but not open-source: the inference code is Apache-2.0, whi
   you earn; Breeze itself speaks English and Chinese only.'
 challengers:
 - name: Fish Audio Drama 3
-  note: 'Highest-ranked open-weight model on the Artificial Analysis provider-voice
-    leaderboard at 1280 Elo, ahead of Drama 3 Preview (1240) and the previous pick,
-    Breeze TTS 2 (1230). Its Community Licence allows commercial self-hosting under
-    US$500k annual revenue, which Breeze''s research/non-commercial weights licence
-    does not. The cost is hardware: a 35B mixture-of-experts model (about 3B active
-    per token) with FP8 experts served via SGLang-Omni or vLLM-Omni, with only community
-    int4 quantisations on the hub, so small-GPU users may still prefer Breeze.'
+  note: 'Top open-weight model on the Artificial Analysis provider-voice leaderboard
+    at 1280 Elo, ahead of Drama 3 Preview (1241) and the current pick, Breeze TTS
+    2 (1232). Its Fish Audio Community Licence v1.0 allows commercial self-hosting
+    below US$500k annual revenue, which Breeze''s research/non-commercial weights
+    do not, though offering it as a hosted voice or inference service needs a separate
+    written licence whatever you earn. The cost is hardware: a 35B mixture-of-experts
+    model (about 3B active per token) with FP8 experts served via SGLang-Omni or vLLM-Omni,
+    with only community quantisations on the hub, so small-GPU users may still prefer
+    Breeze.'
 - name: StepFun StepAudio 2.5 TTS (Aug 2026)
   note: Still trails the pick on the Artificial Analysis provider-voice board, sitting
-    at 1216 against Breeze TTS 2 on 1230, with Fish Audio Drama 3 (1280) and Drama
-    3 Preview (1240) ahead of both. StepFun's newer StepAudio 3 TTS now ranks fifth
-    overall at 1308, behind Fish Audio S3 Pro (1337), but like 2.5 it is priced per
-    million characters and API-only with no weights published, so neither helps self-hosters.
-    StepFun's open-weight audio line remains Step Audio EditX, at 1098 on the same
-    board, plus Step-Audio-2-mini.
+    at 1217 against Breeze TTS 2 on 1232, with Fish Audio Drama 3 (1280) and Drama
+    3 Preview (1241) ahead of both. StepFun's newer StepAudio 3 TTS ranks sixth overall
+    at 1309, behind Qwen-Audio-3.1-TTS-Plus (1359), both Eleven v4 models, Fish Audio
+    S3 Pro (1340) and MOSS-TTS-2.0-Pro-Preview (1310), but it is API-only at $14 per
+    million characters with no weights published, so neither it nor 2.5 helps self-hosters.
+    StepFun's open-weight entry on this board remains Step Audio EditX (Mar 2026)
+    at 1098.
 history:
 - name: Bark
   from: 2023-08-01

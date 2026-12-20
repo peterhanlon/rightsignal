@@ -16,26 +16,32 @@ pick:
   licence: Kimi K3.1 Pro Licence (MIT-style, with a model-as-a-service revenue gate
     above $20m and attribution above 100m MAU)
   why: 'Top released-weight score on Artificial Analysis''s Intelligence Index, now
-    at v5.0.2: 47, against 38 for Amazon Ergo and 32 for DeepSeek V4.1 Flash 1017
-    (max), and the weights are genuinely out — ungated on Hugging Face since 2 November
-    2026 at roughly 1.56TB across 96 shards, with vLLM and SGLang serving snippets
-    on the card. The cost is the trade-off — $3.68 per Index task against DeepSeek''s
-    $0.60 — and at 2.8T total parameters (104B active) it is a multi-node serve, so
-    most teams will rent rather than host. Read the licence if you run a model-as-a-service
-    business above $20m in trailing revenue.'
-caveats: 'Artificial Analysis has moved past the v5.0 run quoted at launch: the index
-  is now v5.0.2 after November regrades (Terminal-Bench 4.1 in place of 4.0, plus
-  an updated FrontierCode-AA 2.0 grading pass), so no v4.x or early-v5 score or cost
-  figure is comparable. On the live v5.0.2 board the pick scores 47 at $3.68 per Index
-  task and DeepSeek V4.1 Flash 1017 (max) sits at 32 at $0.60, while GLM-5.3 no longer
-  appears at all — Z.ai''s current entry is GLM-5.4 (42, released 2 December) and
-  its weights are not available. The pick''s own weights went up on Hugging Face on
+    rebased to v5.1 (nine evaluations, including Terminal-Bench 4.1 and FrontierCode-AA
+    2.0): 43, against 38 for DeepSeek V4.1 Flash 1214 (Max) and 37 for Mistral 5 Flash
+    (Max). The weights are genuinely out — ungated on Hugging Face since 2 November
+    2026, with vLLM and SGLang serving recipes linked from the card — but cost is
+    the trade-off at $4.59 per Index task against DeepSeek''s $0.97, and at 2.8T total
+    parameters (104B active) it is a multi-node serve, so most teams will rent rather
+    than host. The licence is Moonshot''s own Kimi K3.1 Pro Licence, not MIT, so read
+    the LICENSE file before you deploy.'
+caveats: 'Artificial Analysis has moved past the v5.0.x runs quoted at launch: the
+  index is now v5.1 with nine evaluations (AA-Briefcase v1.1, AutomationBench-AA,
+  Terminal-Bench 4.1, FrontierCode-AA 2.0, AA-Omniscience v1.1, GDP.pdf v1.1, HLE-Diamond,
+  FrontierPhysics and Terminal-Bench-Science 0.1), so no v4.x or v5.0 score or cost
+  figure is comparable. On the live v5.1 board the pick scores 43 at $4.59 per Index
+  task, DeepSeek V4.1 Flash 1214 (Max) sits at 38 at $0.97 and the older 1017 checkpoint
+  has dropped off; Z.ai''s GLM-5.4 (announced 23 November, API from 2 December) scores
+  37 with weights still unreleased, and GLM-5.3 itself is gone from the board although
+  GLM-5.3-Flash (Max) remains at 26. The pick''s weights went up on Hugging Face on
   2 November 2026 under the custom Kimi K3.1 Pro Licence — not MIT — so read the LICENSE
   file in the repo before you deploy.'
 challengers:
 - name: DeepSeek-V4.1-Flash-1214
-  note: MIT-licensed, weights ungated since 14 December; far cheaper to serve than
-    the pick, but no independent Intelligence Index score yet.
+  note: 'MIT-licensed and ungated on Hugging Face since 14 December, at roughly 510GB
+    to pull, so it is far cheaper to serve than the pick. It now has an independent
+    number too: 38 on Artificial Analysis''s Intelligence Index v5.1 at $0.97 per
+    task, second among open-weight models and five points off the pick for about a
+    fifth of the cost. Worth a bake-off if your workload is agentic rather than frontier-reasoning.'
 history:
 - name: Llama 2 70B Chat
   from: 2023-08-01
