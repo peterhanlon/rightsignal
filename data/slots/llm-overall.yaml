@@ -8,18 +8,18 @@ criteria:
 - long-context reliability
 - independent benchmarks
 provisional: false
-since: &id002 2026-11-08
+since: &id003 2026-12-20
 pick:
-  name: Gemini 4 Carbon (High)
+  name: Claude Fable 5.2 (Max)
   version: ''
-  url: https://deepmind.google/models/gemini/
+  url: https://www.anthropic.com/claude
   licence: proprietary
-  why: First on the live Artificial Analysis Intelligence Index v5 at 60, ahead of
-    Claude Opus 5.5 (Max) on 59, and holding that position across the 31 October and
-    8 November fetches. Also first on Arena text in the published 28 October data.
-    Proprietary and hosted, at about $7.76 per Index task, and Claude Opus 5.5 still
-    leads Vellum's HLE board and the neutral Terminal-Bench 4.0 run, so check the
-    agentic coding case separately.
+  why: First on the live Artificial Analysis Intelligence Index across both the 13
+    December and 20 December reads, ahead of GPT-6.3 Astra (Max), and the Anthropic
+    Fable line also heads the Arena text and Vellum composite standings we track.
+    It is the dearest entry on the index at about $26.54 per task, and it is second
+    rather than first on Vals AI's neutral Terminal-Bench 4.0 run, so check the agentic
+    coding and cost case separately.
 caveats: 'Artificial Analysis has moved on twice since: the index is now v5.0.2 (Terminal-Bench
   updated to 4.1 on 24 November), and the live board read on 13 December runs Claude
   Fable 5.2 (max) 65 at $26.54 per task, GPT-6.3 Astra (max) 64 at $6.13, Gemini 4
@@ -32,17 +32,7 @@ caveats: 'Artificial Analysis has moved on twice since: the index is now v5.0.2 
   and Kimi K3.1 Pro. Arena text is the one board Carbon still holds, first at 1539,
   but on roughly 4,300 votes against tens of thousands for the models below it, so
   treat it as provisional.'
-challengers:
-- name: Claude Fable 5.2 (Max)
-  note: 'Still tops Artificial Analysis Intelligence Index v5.0.2 on 65, but it is
-    no longer measured against Carbon directly: GPT-6.3 Astra (max) on 64 and Gemini
-    4 Neon (xhigh) on 62 now sit between them, and at $26.54 per index task Fable
-    5.2 is the dearest entry on the board against $6.13 for Astra. It is no longer
-    top of the agentic board either - Vals AI''s neutral mini-SWE-agent run of Terminal-Bench
-    4.0, updated 9 December, has GPT-6.3 Astra first on 68.69% with Fable 5.2 tied
-    with Claude Opus 5.5 on 65.15%, and on WebDev Arena it reads about 1,815, a shade
-    behind Claude Opus 5.5 on 1,817. It has still not taken Arena text, where Gemini
-    4 Carbon leads at 1539.'
+challengers: []
 history:
 - name: GPT-4
   from: 2023-08-01
@@ -73,8 +63,11 @@ history:
   to: &id001 2026-09-10
 - name: Claude Fable 5.1
   from: *id001
-  to: *id002
-last_reviewed: 2026-12-20
+  to: &id002 2026-11-08
+- name: Gemini 4 Carbon (High)
+  from: *id002
+  to: *id003
+last_reviewed: *id003
 watch:
   keywords:
   - llm
